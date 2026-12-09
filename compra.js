@@ -24,6 +24,16 @@
     return (C.packs || []).filter(function (p) { return p.chances === Number(chances); })[0];
   }
 
+  function leerCookie(nombre) {
+    var m = document.cookie.match(new RegExp("(?:^|; )" + nombre + "=([^;]*)"));
+    return m ? decodeURIComponent(m[1]) : "";
+  }
+
+  function fbcDesdeUrl() {
+    var fbclid = new URLSearchParams(location.search).get("fbclid");
+    return fbclid ? "fb.1." + Date.now() + "." + fbclid : "";
+  }
+
   function soloDigitos(v) {
     return String(v || "").replace(/\D/g, "");
   }
@@ -226,7 +236,11 @@
       provincia: form.elements.provincia.value,
       localidad: form.elements.localidad.value.trim(),
       chances: pack.chances,
-      website: form.elements.website.value
+      website: form.elements.website.value,
+      // Para que Meta vincule la compra con el anuncio (API de conversiones).
+      fbp: leerCookie("_fbp"),
+      fbc: leerCookie("_fbc") || fbcDesdeUrl(),
+      ua: navigator.userAgent
     };
 
     bloquear(true);
@@ -265,3 +279,4 @@
     if (e.persisted && estadoListo.hidden) bloquear(false);
   });
 })();
+
