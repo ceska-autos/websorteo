@@ -13,6 +13,9 @@ window.CESKA = {
   cierre: "2027-01-30T23:59:59-03:00",
   sorteo: "2027-01-31T21:00:00-03:00",
 
+  // La barra de "chances vendidas" se llena contra esta meta.
+  metaChances: 1000,
+
   // Opciones de compra. "mercadoPago" es el link de pago fijo de cada opción.
   // Si cambiás un precio, cambialo también en CONFIG.PACKS del Apps Script.
   // "oculto: true" la saca de la web sin borrarla.

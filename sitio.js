@@ -105,6 +105,24 @@
     tic();
   }
 
+  /* Barra de chances vendidas */
+  var progreso = document.querySelector("[data-progreso]");
+  if (progreso && C.apiUrl && C.metaChances) {
+    fetch(C.apiUrl + "?accion=progreso")
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d || !d.ok) return;
+        var vendidos = Number(d.vendidos) || 0;
+        var pct = Math.min(100, Math.floor(vendidos * 100 / C.metaChances));
+        progreso.querySelector("[role=progressbar]").setAttribute("aria-valuenow", pct);
+        progreso.hidden = false;
+        requestAnimationFrame(function () {
+          progreso.querySelector("[data-progreso-relleno]").style.width = Math.max(pct, 2) + "%";
+        });
+      })
+      .catch(function () {});
+  }
+
   /* Año del pie */
   document.querySelectorAll("[data-anio]").forEach(function (el) {
     el.textContent = new Date().getFullYear();

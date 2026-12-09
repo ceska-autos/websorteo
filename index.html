@@ -101,6 +101,12 @@ fbq('init','1634297291475892');fbq('track','PageView');
       <p class="rotulo">Seleccioná tus chances</p>
       <div class="packs" data-packs role="radiogroup" aria-label="Opciones de compra"></div>
 
+      <div class="progreso" data-progreso hidden>
+        <p class="progreso__titulo"><svg><use href="#i-ticket"/></svg>Chances vendidas</p>
+        <div class="progreso__barra" role="progressbar" aria-label="Porcentaje de chances vendidas" aria-valuemin="0" aria-valuemax="100"><span data-progreso-relleno></span></div>
+        <p class="progreso__nota">¡Sumate antes del cierre!</p>
+      </div>
+
       <div class="cuenta" data-cuenta>
         <p class="cuenta__titulo"><svg><use href="#i-reloj"/></svg><span data-cuenta-titulo>¡El sorteo cierra en!</span></p>
         <div class="cuenta__numeros" data-cuenta-numeros>
