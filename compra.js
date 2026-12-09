@@ -147,6 +147,14 @@
       return "<span>" + String(n).replace(/\D/g, "") + "</span>";
     }).join("");
 
+    var comprobante = document.getElementById("resComprobante");
+    if (comprobante && C.whatsapp) {
+      comprobante.href = "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(
+        "Hola! Te envío el comprobante de transferencia del pedido " + res.pedido +
+        " (" + pack.chances + (pack.chances === 1 ? " chance" : " chances") + ", " + dinero(pack.precio) + ")."
+      );
+    }
+
     var pagar = document.getElementById("resPagar");
     pagar.href = pack.mercadoPago || "https://wa.me/" + C.whatsapp;
     pagar.textContent = "Pagar " + dinero(pack.precio);
@@ -235,6 +243,20 @@
         bloquear(false);
         mostrarError(err.message, true);
       });
+  });
+
+  // Copiar CBU y alias
+  document.querySelectorAll("[data-copiar]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var original = b.textContent;
+      var listo = function () {
+        b.textContent = "¡Copiado!";
+        setTimeout(function () { b.textContent = original; }, 1600);
+      };
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(b.dataset.copiar).then(listo).catch(function () {});
+      }
+    });
   });
 
   // Si vuelve desde Mercado Pago con "atrás", sigue viendo sus números y el botón de pago.
