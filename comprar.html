@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finalizar compra | Sorteo Gol Trend | Automotores Ceska</title>
+<meta name="description" content="Completá tus datos y pagá tus chances con Mercado Pago. Tus números te llegan por email.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1634297291475892');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1634297291475892&ev=PageView&noscript=1"></noscript>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-libro" viewBox="0 0 24 24"><path d="M12 7v14M3 18V5a1 1 0 0 1 1-1h5a3 3 0 0 1 3 3 3 3 0 0 1 3-3h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a2 2 0 0 0-2 2 2 2 0 0 0-2-2H4a1 1 0 0 1-1-1Z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+</svg>
+
+<header class="cabecera">
+  <div class="contenedor cabecera__fila">
+    <a class="marca" href="./">
+      <span class="marca__logo"><img src="img/logo.jpg" alt="" width="36" height="36" onerror="this.parentNode.classList.add('sin-imagen')"></span>
+      <span class="marca__nombre"><b>Ceska</b> Automotores</span>
+    </a>
+  </div>
+</header>
+
+<main class="checkout contenedor">
+  <a class="volver" href="./">← Volver</a>
+  <h1>Finalizar compra</h1>
+
+  <div class="checkout__grilla">
+    <form id="formCompra" novalidate>
+
+      <section class="panel">
+        <div class="pedido">
+          <div class="foto" data-label=""><img src="img/auto.jpg" alt="" onerror="this.parentNode.classList.add('sin-imagen')"></div>
+          <div class="pedido__texto">
+            <p class="pedido__nombre">Pack de Cursos Digitales de Oficios · Sorteo Gol Trend</p>
+            <p class="pedido__detalle" id="pedidoDetalle">—</p>
+          </div>
+          <div class="pedido__precio">
+            <strong id="pedidoPrecio">—</strong>
+            <span>Total a pagar</span>
+          </div>
+        </div>
+        <div class="opciones" data-opciones role="radiogroup" aria-label="Cambiar pack de chances"></div>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel__titulo">Tus datos</h2>
+        <div class="campos">
+          <div class="campo campo--ancho">
+            <label for="nombre">Nombre y apellido *</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" maxlength="80" placeholder="Como figura en tu DNI">
+            <p class="campo__error"></p>
+          </div>
+          <div class="campo">
+            <label for="dni">DNI *</label>
+            <input id="dni" name="dni" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="12345678">
+            <p class="campo__ayuda">Sin puntos. Lo pedimos para entregar el premio.</p>
+            <p class="campo__error"></p>
+          </div>
+          <div class="campo">
+            <label for="whatsapp">WhatsApp *</label>
+            <input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="11 2345 6789">
+            <p class="campo__ayuda">Con código de área, sin 0 ni 15.</p>
+            <p class="campo__error"></p>
+          </div>
+          <div class="campo campo--ancho">
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="tu@email.com">
+            <p class="campo__ayuda">Acá te llegan tus números y el acceso a los cursos.</p>
+            <p class="campo__error"></p>
+          </div>
+          <div class="campo">
+            <label for="provincia">Provincia *</label>
+            <select id="provincia" name="provincia">
+              <option value="">Seleccionar</option>
+              <option>Buenos Aires</option>
+              <option>Ciudad Autónoma de Buenos Aires</option>
+              <option>Catamarca</option>
+              <option>Chaco</option>
+              <option>Chubut</option>
+              <option>Córdoba</option>
+              <option>Corrientes</option>
+              <option>Entre Ríos</option>
+              <option>Formosa</option>
+              <option>Jujuy</option>
+              <option>La Pampa</option>
+              <option>La Rioja</option>
+              <option>Mendoza</option>
+              <option>Misiones</option>
+              <option>Neuquén</option>
+              <option>Río Negro</option>
+              <option>Salta</option>
+              <option>San Juan</option>
+              <option>San Luis</option>
+              <option>Santa Cruz</option>
+              <option>Santa Fe</option>
+              <option>Santiago del Estero</option>
+              <option>Tierra del Fuego</option>
+              <option>Tucumán</option>
+            </select>
+            <p class="campo__error"></p>
+          </div>
+          <div class="campo">
+            <label for="localidad">Localidad *</label>
+            <input id="localidad" name="localidad" type="text" autocomplete="address-level2" maxlength="80" placeholder="Ciudad">
+            <p class="campo__error"></p>
+          </div>
+          <div class="trampa" aria-hidden="true">
+            <label for="website">No completar</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <label class="check">
+          <input type="checkbox" name="acepto" id="acepto">
+          <span>Soy mayor de 18 años, tengo DNI y domicilio en Argentina, y acepto las <a href="terminos.html" target="_blank">bases y condiciones</a> del sorteo.</span>
+        </label>
+      </section>
+    </form>
+
+    <aside class="checkout__lateral">
+      <div class="panel">
+        <div class="total"><span>Total a pagar:</span><strong id="totalPagar">—</strong></div>
+        <button class="btn btn--primario btn--bloque" type="submit" form="formCompra" id="btnPagar">Confirmar pedido</button>
+        <div class="aviso-error" id="errorGeneral" role="alert" hidden></div>
+        <ul class="lista-lateral">
+          <li><svg><use href="#i-mail"/></svg>Al confirmar ves tus números al instante y te llegan por email.</li>
+          <li><svg><use href="#i-escudo"/></svg>Después pagás en Mercado Pago con tarjeta, transferencia o dinero en cuenta.</li>
+          <li><svg><use href="#i-libro"/></svg>Incluye el Pack de 15 cursos digitales de oficios.</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<a class="flotante" href="https://wa.me/5491165117490" target="_blank" rel="noopener" aria-label="¿Necesitás ayuda? Escribinos por WhatsApp"><svg><use href="#i-chat"/></svg></a>
+
+<div class="procesando" id="procesando" role="dialog" aria-modal="true" aria-labelledby="procesandoTitulo" hidden>
+  <div class="procesando__caja">
+    <div id="estadoCargando">
+      <div class="giro" aria-hidden="true"></div>
+      <h2 id="procesandoTitulo">Reservando tus números</h2>
+      <p>Esto tarda unos segundos.</p>
+    </div>
+    <div id="estadoListo" hidden>
+      <p class="pastilla">Pedido <span id="resPedido"></span></p>
+      <h2>Ya tenés tus números</h2>
+      <p>También te los mandamos a <b id="resEmail"></b> junto con el acceso a los cursos.</p>
+      <div class="numeros" id="resNumeros"></div>
+      <a class="btn btn--primario btn--bloque" id="resPagar" href="#">Pagar en Mercado Pago</a>
+      <p class="procesando__nota">Pagás en Mercado Pago. Tus chances quedan confirmadas cuando se acredita el pago.</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/compra.js"></script>
+</body>
+</html>
