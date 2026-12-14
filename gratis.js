@@ -79,6 +79,12 @@
     });
   });
 
+  // Meta: evento ContactoWhatsApp en cualquier botón o link de WhatsApp.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
+    if (a && typeof fbq === "function") fbq("trackCustom", "ContactoWhatsApp");
+  });
+
   function mostrarError(mensaje) {
     errorGeneral.textContent = mensaje;
     errorGeneral.hidden = false;

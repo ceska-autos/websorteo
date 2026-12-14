@@ -245,8 +245,12 @@
 
     bloquear(true);
 
+    // El mismo event_id va por navegador y por servidor (API de conversiones): Meta cuenta uno solo.
+    datos.ic = "ic_" + Date.now() + "_" + Math.random().toString(36).slice(2, 10);
     if (typeof fbq === "function") {
-      fbq("track", "InitiateCheckout", { content_name: pack.chances + " chances", value: pack.precio, currency: "ARS" });
+      fbq("track", "InitiateCheckout",
+        { content_name: pack.chances + " chances", value: pack.precio, currency: "ARS" },
+        { eventID: datos.ic });
     }
 
     registrarPedido(datos)
@@ -257,6 +261,12 @@
         bloquear(false);
         mostrarError(err.message, true);
       });
+  });
+
+  // Meta: evento ContactoWhatsApp en cualquier botón o link de WhatsApp.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
+    if (a && typeof fbq === "function") fbq("trackCustom", "ContactoWhatsApp");
   });
 
   // Copiar CBU y alias
@@ -279,4 +289,3 @@
     if (e.persisted && estadoListo.hidden) bloquear(false);
   });
 })();
-

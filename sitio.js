@@ -123,6 +123,12 @@
       .catch(function () {});
   }
 
+  // Meta: evento ContactoWhatsApp en cualquier botón o link de WhatsApp.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
+    if (a && typeof fbq === "function") fbq("trackCustom", "ContactoWhatsApp");
+  });
+
   /* Año del pie */
   document.querySelectorAll("[data-anio]").forEach(function (el) {
     el.textContent = new Date().getFullYear();
